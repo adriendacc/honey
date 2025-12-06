@@ -1,0 +1,342 @@
+[
+  {
+    "id": 1,
+    "name": "Cyberpunk 2077",
+    "categories": ["RPG", "Action", "Open World"],
+    "initialPrice": 59.99,
+    "discountPercentage": 50,
+    "rating": 4.5,
+    "releaseDate": "2020-12-10",
+    "platforms": ["PC", "PS4", "Xbox One"],
+    "summary": "Cyberpunk 2077 is an open-world, action-adventure story set in Night City, a megalopolis obsessed with power, glamour, and body modification.",
+    "publisher": "CD Projekt",
+    "ageRestriction": "18+",
+    "backgroundImage": "https://gaming-cdn.com/images/products/17688/616x353/cyberpunk-2077-playstation-5-playstation-4-jeu-playstation-store-cover.jpg?v=1748447708",
+    "posterImage": "https://example.com/images/cyberpunk2077-poster.jpg",
+    "additionalInfo": {
+      "languages": ["English", "French", "German"],
+      "multiplayer": false,
+      "dlcAvailable": true
+    }
+  },
+  {
+    "id": 2,
+    "name": "The Witcher 3: Wild Hunt",
+    "categories": ["RPG", "Fantasy", "Open World"],
+    "initialPrice": 39.99,
+    "discountPercentage": 60,
+    "rating": 4.9,
+    "releaseDate": "2015-05-19",
+    "platforms": ["PC", "PS4", "Xbox One", "Nintendo Switch"],
+    "summary": "The Witcher 3: Wild Hunt is a story-driven, open-world RPG set in a visually stunning fantasy universe full of meaningful choices and impactful consequences.",
+    "publisher": "CD Projekt",
+    "ageRestriction": "18+",
+    "backgroundImage": "https://gaming-cdn.com/images/products/943/616x353/the-witcher-3-wild-hunt-xbox-one-xbox-series-x-s-jeu-microsoft-store-europe-cover.jpg?v=1730907873",
+    "posterImage": "https://example.com/images/witcher3-poster.jpg",
+    "additionalInfo": {
+      "languages": ["English", "Polish", "French"],
+      "multiplayer": false,
+      "dlcAvailable": true
+    }
+  },
+  {
+    "id": 3,
+    "name": "Elden Ring",
+    "categories": ["RPG", "Action", "Open World"],
+    "initialPrice": 59.99,
+    "discountPercentage": 30,
+    "rating": 4.8,
+    "releaseDate": "2022-02-25",
+    "platforms": ["PC", "PS4", "PS5", "Xbox One", "Xbox Series X"],
+    "summary": "Rise, Tarnished, and be guided by grace to brandish the power of the Elden Ring and become an Elden Lord in the Lands Between.",
+    "publisher": "FromSoftware Inc.",
+    "ageRestriction": "16+",
+    "backgroundImage": "https://gaming-cdn.com/images/products/4824/616x353/elden-ring-pc-jeu-steam-europe-cover.jpg?v=1733242800",
+    "posterImage": "https://example.com/images/eldenring-poster.jpg",
+    "additionalInfo": {
+      "languages": ["English", "French", "German", "Spanish"],
+      "multiplayer": true,
+      "dlcAvailable": true
+    }
+  },
+  {
+    "id": 4,
+    "name": "Red Dead Redemption 2",
+    "categories": ["Action", "Adventure", "Open World"],
+    "initialPrice": 59.99,
+    "discountPercentage": 67,
+    "rating": 4.9,
+    "releaseDate": "2019-12-05",
+    "platforms": ["PC", "PS4", "Xbox One"],
+    "summary": "Epic tale of outlaw Arthur Morgan and the Van der Linde gang on the run across America at the dawn of the modern age.",
+    "publisher": "Rockstar Games",
+    "ageRestriction": "18+",
+    "backgroundImage": "https://gaming-cdn.com/images/products/3159/616x353/red-dead-redemption-2-pc-jeu-rockstar-cover.jpg?v=1732032000",
+    "posterImage": "https://example.com/images/rdr2-poster.jpg",
+    "additionalInfo": {
+      "languages": ["English", "French", "German", "Spanish", "Italian"],
+      "multiplayer": true,
+      "dlcAvailable": false
+    }
+  },
+  {
+    "id": 5,
+    "name": "Grand Theft Auto V",
+    "categories": ["Action", "Open World", "Multiplayer"],
+    "initialPrice": 29.99,
+    "discountPercentage": 50,
+    "rating": 4.7,
+    "releaseDate": "2015-04-14",
+    "platforms": ["PC", "PS4", "PS5", "Xbox One", "Xbox Series X"],
+    "summary": "Pull off a series of dangerous heists in a ruthless city where you can trust nobody.",
+    "publisher": "Rockstar Games",
+    "ageRestriction": "18+",
+    "backgroundImage": "https://gaming-cdn.com/images/products/186/616x353/grand-theft-auto-v-pc-jeu-rockstar-cover.jpg?v=1733155200",
+    "posterImage": "https://example.com/images/gtav-poster.jpg",
+    "additionalInfo": {
+      "languages": ["English", "French", "German", "Spanish", "Italian", "Portuguese"],
+      "multiplayer": true,
+      "dlcAvailable": true
+    }
+  },
+  {
+    "id": 6,
+    "name": "God of War Ragnarök",
+    "categories": ["Action", "Adventure", "Story Rich"],
+    "initialPrice": 69.99,
+    "discountPercentage": 20,
+    "rating": 4.9,
+    "releaseDate": "2022-11-09",
+    "platforms": ["PS4", "PS5"],
+    "summary": "Kratos and Atreus journey through the Nine Realms as Asgardian forces prepare for Ragnarök.",
+    "publisher": "PlayStation PC LLC",
+    "ageRestriction": "18+",
+    "backgroundImage": "https://gaming-cdn.com/images/products/14278/616x353/god-of-war-ragnarok-pc-jeu-steam-cover.jpg?v=1732204800",
+    "posterImage": "https://example.com/images/gowr-poster.jpg",
+    "additionalInfo": {
+      "languages": ["English", "French", "German", "Spanish", "Italian"],
+      "multiplayer": false,
+      "dlcAvailable": true
+    }
+  },
+  {
+    "id": 7,
+    "name": "Hogwarts Legacy",
+    "categories": ["RPG", "Open World", "Fantasy"],
+    "initialPrice": 59.99,
+    "discountPercentage": 40,
+    "rating": 4.6,
+    "releaseDate": "2023-02-10",
+    "platforms": ["PC", "PS5", "Xbox Series X", "Switch"],
+    "summary": "Immersive, open-world action RPG set in the wizarding world of the 1800s.",
+    "publisher": "Warner Bros. Games",
+    "ageRestriction": "12+",
+    "backgroundImage": "https://gaming-cdn.com/images/products/9566/616x353/hogwarts-legacy-l-heritage-de-poudlard-pc-jeu-steam-europe-cover.jpg?v=1732636800",
+    "posterImage": "https://example.com/images/hogwarts-poster.jpg",
+    "additionalInfo": {
+      "languages": ["English", "French", "German", "Spanish", "Italian"],
+      "multiplayer": false,
+      "dlcAvailable": true
+    }
+  },
+  {
+    "id": 8,
+    "name": "EA SPORTS FC 24",
+    "categories": ["Sports", "Simulation", "Multiplayer"],
+    "initialPrice": 69.99,
+    "discountPercentage": 60,
+    "rating": 3.5,
+    "releaseDate": "2023-09-29",
+    "platforms": ["PC", "PS4", "PS5", "Xbox One", "Xbox Series X", "Switch"],
+    "summary": "Future of football with the most authentic experience and global competitions.",
+    "publisher": "Electronic Arts",
+    "ageRestriction": "3+",
+    "backgroundImage": "https://gaming-cdn.com/images/products/13988/616x353/ea-sports-fc-24-pc-jeu-ea-app-cover.jpg?v=1727424000",
+    "posterImage": "https://example.com/images/fc24-poster.jpg",
+    "additionalInfo": {
+      "languages": ["English", "French", "German", "Spanish", "Italian"],
+      "multiplayer": true,
+      "dlcAvailable": true
+    }
+  },
+  {
+    "id": 9,
+    "name": "Call of Duty: Modern Warfare III",
+    "categories": ["FPS", "Action", "Multiplayer"],
+    "initialPrice": 69.99,
+    "discountPercentage": 15,
+    "rating": 3.0,
+    "releaseDate": "2023-11-10",
+    "platforms": ["PC", "PS4", "PS5", "Xbox One", "Xbox Series X"],
+    "summary": "Direct sequel to Modern Warfare II, with Task Force 141 facing a new global threat.",
+    "publisher": "Activision",
+    "ageRestriction": "18+",
+    "backgroundImage": "https://gaming-cdn.com/images/products/14660/616x353/call-of-duty-modern-warfare-iii-cross-gen-bundle-xbox-one-xbox-series-x-s-jeu-microsoft-store-europe-cover.jpg?v=1731661200",
+    "posterImage": "https://example.com/images/mw3-poster.jpg",
+    "additionalInfo": {
+      "languages": ["English", "French", "German", "Spanish", "Italian"],
+      "multiplayer": true,
+      "dlcAvailable": true
+    }
+  },
+  {
+    "id": 10,
+    "name": "Minecraft",
+    "categories": ["Survival", "Sandbox", "Adventure"],
+    "initialPrice": 29.99,
+    "discountPercentage": 0,
+    "rating": 4.8,
+    "releaseDate": "2011-11-18",
+    "platforms": ["PC", "PS4", "Xbox One", "Switch", "Mobile"],
+    "summary": "Explore, survive the night, and create anything you can imagine in a blocky sandbox world.",
+    "publisher": "Mojang Studios",
+    "ageRestriction": "7+",
+    "backgroundImage": "https://gaming-cdn.com/images/products/1904/616x353/minecraft-java-bedrock-edition-pc-jeu-microsoft-store-cover.jpg?v=1732611600",
+    "posterImage": "https://example.com/images/minecraft-poster.jpg",
+    "additionalInfo": {
+      "languages": ["English", "French", "German", "Spanish", "Italian", "Japanese", "Korean"],
+      "multiplayer": true,
+      "dlcAvailable": true
+    }
+  },
+  {
+    "id": 11,
+    "name": "Baldur's Gate 3",
+    "categories": ["RPG", "Strategy", "Story Rich"],
+    "initialPrice": 59.99,
+    "discountPercentage": 10,
+    "rating": 4.9,
+    "releaseDate": "2023-08-03",
+    "platforms": ["PC", "PS5", "Xbox Series X"],
+    "summary": "Party-based RPG in the Dungeons & Dragons universe where your choices shape the story.",
+    "publisher": "Larian Studios",
+    "ageRestriction": "18+",
+    "backgroundImage": "https://gaming-cdn.com/images/products/5801/616x353/baldur-s-gate-3-pc-jeu-steam-cover.jpg?v=1732204800",
+    "posterImage": "https://example.com/images/bg3-poster.jpg",
+    "additionalInfo": {
+      "languages": ["English", "French", "German", "Spanish", "Italian"],
+      "multiplayer": true,
+      "dlcAvailable": false
+    }
+  },
+  {
+    "id": 12,
+    "name": "The Legend of Zelda: Tears of the Kingdom",
+    "categories": ["Action", "Adventure", "Open World"],
+    "initialPrice": 69.99,
+    "discountPercentage": 0,
+    "rating": 4.9,
+    "releaseDate": "2023-05-12",
+    "platforms": ["Switch"],
+    "summary": "Sequel to Breath of the Wild with sprawling Hyrule landscapes and mysterious sky islands.",
+    "publisher": "Nintendo",
+    "ageRestriction": "10+",
+    "backgroundImage": "https://gaming-cdn.com/images/products/8286/616x353/the-legend-of-zelda-tears-of-the-kingdom-switch-jeu-nintendo-eshop-europe-cover.jpg?v=1715695200",
+    "posterImage": "https://example.com/images/zelda-totk-poster.jpg",
+    "additionalInfo": {
+      "languages": ["English", "French", "German", "Spanish", "Italian", "Dutch", "Russian"],
+      "multiplayer": false,
+      "dlcAvailable": false
+    }
+  },
+  {
+    "id": 13,
+    "name": "Starfield",
+    "categories": ["RPG", "Sci-Fi", "Open World"],
+    "initialPrice": 69.99,
+    "discountPercentage": 35,
+    "rating": 3.8,
+    "releaseDate": "2023-09-06",
+    "platforms": ["PC", "Xbox Series X"],
+    "summary": "In this next generation role-playing game set amongst the stars, create any character you want and explore with unparalleled freedom.",
+    "publisher": "Bethesda Softworks",
+    "ageRestriction": "18+",
+    "backgroundImage": "https://gaming-cdn.com/images/products/12593/616x353/starfield-pc-jeu-steam-europe-cover.jpg?v=1693478400",
+    "posterImage": "https://example.com/images/starfield-poster.jpg",
+    "additionalInfo": {
+      "languages": ["English", "French", "German", "Spanish", "Italian"],
+      "multiplayer": false,
+      "dlcAvailable": true
+    }
+  },
+  {
+    "id": 14,
+    "name": "Diablo IV",
+    "categories": ["Action", "RPG", "Hack & Slash"],
+    "initialPrice": 69.99,
+    "discountPercentage": 45,
+    "rating": 4.1,
+    "releaseDate": "2023-06-06",
+    "platforms": ["PC", "PS4", "PS5", "Xbox One", "Xbox Series X"],
+    "summary": "Endless evil to slaughter, countless abilities to master, nightmarish dungeons, and legendary loot.",
+    "publisher": "Blizzard Entertainment",
+    "ageRestriction": "18+",
+    "backgroundImage": "https://gaming-cdn.com/images/products/12525/616x353/diablo-iv-4-pc-jeu-battle-net-cover.jpg?v=1685700000",
+    "posterImage": "https://example.com/images/diablo4-poster.jpg",
+    "additionalInfo": {
+      "languages": ["English", "French", "German", "Spanish", "Italian", "Polish"],
+      "multiplayer": true,
+      "dlcAvailable": true
+    }
+  },
+  {
+    "id": 15,
+    "name": "Forza Horizon 5",
+    "categories": ["Racing", "Open World", "Simulation"],
+    "initialPrice": 59.99,
+    "discountPercentage": 55,
+    "rating": 4.7,
+    "releaseDate": "2021-11-09",
+    "platforms": ["PC", "Xbox One", "Xbox Series X"],
+    "summary": "Your ultimate Horizon adventure awaits in vibrant and ever-evolving open world landscapes of Mexico.",
+    "publisher": "Xbox Game Studios",
+    "ageRestriction": "3+",
+    "backgroundImage": "https://gaming-cdn.com/images/products/9015/616x353/forza-horizon-5-pc-xbox-one-xbox-series-x-s-jeu-microsoft-store-europe-cover.jpg?v=1693996800",
+    "posterImage": "https://example.com/images/forza5-poster.jpg",
+    "additionalInfo": {
+      "languages": ["English", "French", "German", "Spanish", "Italian", "Portuguese"],
+      "multiplayer": true,
+      "dlcAvailable": true
+    }
+  },
+  {
+    "id": 16,
+    "name": "Resident Evil 4 Remake",
+    "categories": ["Horror", "Action", "Survival"],
+    "initialPrice": 59.99,
+    "discountPercentage": 40,
+    "rating": 4.8,
+    "releaseDate": "2023-03-24",
+    "platforms": ["PC", "PS4", "PS5", "Xbox Series X"],
+    "summary": "Survival horror reimagined, with modernized gameplay, a reimagined storyline, and vividly detailed graphics.",
+    "publisher": "CAPCOM Co., Ltd.",
+    "ageRestriction": "18+",
+    "backgroundImage": "https://gaming-cdn.com/images/products/14312/616x353/resident-evil-4-remake-pc-jeu-steam-cover.jpg?v=1680105600",
+    "posterImage": "https://example.com/images/re4remake-poster.jpg",
+    "additionalInfo": {
+      "languages": ["English", "French", "German", "Spanish", "Italian", "Portuguese"],
+      "multiplayer": false,
+      "dlcAvailable": true
+    }
+  },
+  {
+    "id": 17,
+    "name": "League of Legends",
+    "categories": ["MOBA", "Multiplayer", "Competitive"],
+    "initialPrice": 0,
+    "discountPercentage": 0,
+    "rating": 4.2,
+    "releaseDate": "2009-10-27",
+    "platforms": ["PC"],
+    "summary": "Team-based strategy game where two teams of five champions face off to destroy the enemy base.",
+    "publisher": "Riot Games",
+    "ageRestriction": "12+",
+    "backgroundImage": "https://gaming-cdn.com/images/products/1222/616x353/league-of-legends-pc-jeu-riot-games-cover.jpg?v=1682505600",
+    "posterImage": "https://example.com/images/lol-poster.jpg",
+    "additionalInfo": {
+      "languages": ["English", "French", "German", "Spanish", "Italian", "Polish", "Russian"],
+      "multiplayer": true,
+      "dlcAvailable": true
+    }
+  }
+]

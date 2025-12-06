@@ -1,0 +1,17 @@
+.home{
+    width: 100%;
+    min-height: 80dvh;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    align-items: center;
+}
+.home__content{
+    width: 75%;
+    display : flex;
+    flex-wrap: wrap;
+    justify-content: start;
+    align-items: center;
+    gap: 30px;
+
+}
